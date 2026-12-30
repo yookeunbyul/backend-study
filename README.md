@@ -9,7 +9,7 @@ Java 21 · Spring Boot · MySQL · Docker
 
 ## 진행 상황
 
-- [ ] 1. HTTP와 요청 흐름 이해하기
+- [x] 1. HTTP와 요청 흐름 이해하기
 - [ ] 2. SQL 기초 (SELECT, JOIN, 테이블 설계)
 - [ ] 3. 글 등록 API: 요청이 DB에 저장되기까지
 - [ ] 4. 글 조회·수정·삭제 API
