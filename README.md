@@ -11,7 +11,7 @@ Java 21 · Spring Boot · PostgreSQL · Docker
 
 - [x] 1. HTTP와 요청 흐름 이해하기
 - [x] 2. SQL 기초 (SELECT, JOIN, 테이블 설계)
-- [ ] 3. 글 등록 API: 요청이 DB에 저장되기까지
+- [x] 3. 글 등록 API: 요청이 DB에 저장되기까지
 - [ ] 4. 글 조회·수정·삭제 API
 - [ ] 5. 입력값 검증과 예외 처리
 - [ ] 6. 트랜잭션: 중간에 실패하면 어떻게 될까
@@ -30,4 +30,4 @@ Java 21 · Spring Boot · PostgreSQL · Docker
 ## 폴더
 
 - `docs/`: 공부 기록 ([기록 양식](docs/00-template.md))
-- `board-api/`: 게시판 API (3단계에서 추가)
+- `board-api/`: 게시판 API (Spring Boot)
