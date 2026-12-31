@@ -1,9 +1,9 @@
 package com.example.board_api;
 
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestBody;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.http.HttpStatus;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
 
 @RestController
 public class PostController {
@@ -15,8 +15,25 @@ public class PostController {
     }
 
     @GetMapping("/posts")
-    public String getPosts() {
-        return "글 목록이 나올 자리";
+    public List<PostSummary> getPosts() {
+        return postService.getPosts();
+    }
+
+    @GetMapping("/posts/{id}")
+    public PostDetail getPost(@PathVariable Long id) {
+        return postService.getPost(id);
+    }
+
+    @DeleteMapping("/posts/{id}")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    public void deletePost(@PathVariable Long id) {
+        postService.deletePost(id);
+    }
+
+    @PutMapping("/posts/{id}")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    public void updatePost(@PathVariable Long id, @RequestBody UpdatePostRequest request) {
+        postService.updatePost(id,request);
     }
 
     @PostMapping("/posts")
